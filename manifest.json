@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0-dev",
-  "apkUrl": "https://github.com/PH-Palmito/alpha-lock-releases/releases/download/v0.5.0/app-debug.apk",
-  "sha256": "8aab86cf1df346cd8aa5890c19613da4d39a280e3416e813fd0b34bd65ba1f9c",
+  "versionCode": 6,
+  "versionName": "0.6.0-dev",
+  "apkUrl": "https://github.com/PH-Palmito/alpha-lock-releases/releases/download/v0.6.0/app-debug.apk",
+  "sha256": "ad533d0cc15cdb6927f220f1e3bf23e7d2610eeae5ac10025e0835d2ca1cd1d6",
   "rolloutAt": 0,
   "minBatteryPercent": 20
 }
