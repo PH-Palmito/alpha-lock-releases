@@ -4,5 +4,6 @@
   "apkUrl": "https://github.com/PH-Palmito/alpha-lock-releases/releases/download/v0.9.0/app-release.apk",
   "sha256": "d1d9ba6221337cbf47e3862edc277c23ee52599810d002c9015450ef9ece22b8",
   "rolloutAt": 0,
-  "minBatteryPercent": 20
+  "minBatteryPercent": 20,
+  "telemetryUrl": "https://alpha-telemetria.pedro-bispo.workers.dev/ingest"
 }
