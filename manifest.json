@@ -2,7 +2,7 @@
   "versionCode": 10,
   "versionName": "0.10.0",
   "apkUrl": "https://github.com/PH-Palmito/alpha-lock-releases/releases/download/v0.10.0/app-release.apk",
-  "sha256": "a83a1af54566ecb8f20333ba92c16d61a82c457a3ab059940b218eb9bc8a6421",
+  "sha256": "be9a2a17a5b9411fae450016e59af173546697b7776d39e428f9360df5091fce",
   "rolloutAt": 0,
   "minBatteryPercent": 20,
   "telemetryUrl": "https://alpha-telemetria.pedro-bispo.workers.dev/ingest"
